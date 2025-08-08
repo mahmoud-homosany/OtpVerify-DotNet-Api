@@ -1,0 +1,15 @@
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\bin\Debug\net9.0\Repository.deps.json
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\bin\Debug\net9.0\Repository.dll
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\bin\Debug\net9.0\Repository.pdb
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\bin\Debug\net9.0\Data.dll
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\bin\Debug\net9.0\Data.pdb
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\Repository.csproj.AssemblyReference.cache
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\Repository.AssemblyInfoInputs.cache
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\Repository.AssemblyInfo.cs
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\Repository.csproj.CoreCompileInputs.cache
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\Repository.csproj.Up2Date
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\Repository.dll
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\refint\Repository.dll
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\Repository.pdb
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\RepositoryLayer\obj\Debug\net9.0\ref\Repository.dll

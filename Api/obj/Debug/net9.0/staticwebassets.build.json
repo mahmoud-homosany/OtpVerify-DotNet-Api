@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "1bUa8LjnLysKM8i6Tba5TerTRFIsJVv16sfQvJgoGv8=",
+  "Source": "Api",
+  "BasePath": "_content/Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Api\\wwwroot",
+      "Source": "Api",
+      "ContentRoot": "D:\\iti\\Tasks & Small Projects\\Small Project\\Sign Up Company\\BackEnd\\SignUpCompany\\Api\\wwwroot\\",
+      "BasePath": "_content/Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}

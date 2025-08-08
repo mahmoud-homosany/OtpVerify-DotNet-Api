@@ -1,0 +1,14 @@
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\bin\Debug\net9.0\Data.deps.json
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\bin\Debug\net9.0\Data.runtimeconfig.json
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\bin\Debug\net9.0\Data.dll
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\bin\Debug\net9.0\Data.pdb
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\Data.csproj.AssemblyReference.cache
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\Data.AssemblyInfoInputs.cache
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\Data.AssemblyInfo.cs
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\Data.csproj.CoreCompileInputs.cache
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\Data.dll
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\refint\Data.dll
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\Data.pdb
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\Data.genruntimeconfig.cache
+D:\iti\Tasks & Small Projects\Small Project\Sign Up Company\BackEnd\SignUpCompany\DataLayer\obj\Debug\net9.0\ref\Data.dll
